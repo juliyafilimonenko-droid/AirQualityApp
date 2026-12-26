@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+.cache.sqlite 
+.nicegui/
+
+# Quarto
+_site/
+.quarto/
+
+# Idea
+.idea/
